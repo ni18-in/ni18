@@ -1,333 +1,646 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Find the nearest C-DAC training centers with ease using the C-DAC Center Finder. Get details on location, courses, and contact information for your convenience.">
-    <title>C-DAC Center Finder | NI18</title>
-    
-    <!-- Google Fonts -->
-    <!-- DNS Preconnect / Prefetch Hints -->
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-    <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C-DAC Center Finder — Cutoffs &amp; Placements | NI18</title>
+  <meta name="description" content="Instantly compare cutoff ranks and placement rates across 16 major C-DAC training centers in Pune, Mumbai, Bengaluru, Hyderabad, Noida, and Karad.">
+  <meta name="author" content="NI18">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ni18-in.github.io/ni18/c-dac-center-finder.html">
 
-    <!-- Material Symbols Outlined icons -->
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+  <meta name="color-scheme" content="light dark">
+  <script>try{document.querySelector('meta[name="color-scheme"]').content=localStorage.getItem("color-scheme")??"light dark";}catch{}</script>
+  <meta name="theme-color" content="#1248d4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a0d13" media="(prefers-color-scheme: dark)">
 
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NI18">
+  <meta property="og:url" content="https://ni18-in.github.io/ni18/c-dac-center-finder.html">
+  <meta property="og:title" content="C-DAC Center Finder — Cutoffs &amp; Placements | NI18">
+  <meta property="og:description" content="Search and filter 16 major C-DAC institutes by city, course (DAC, DBDA, DESD, DITISS, IOT, DMC), cutoff rank, and placement percentage.">
+  <meta property="og:image" content="https://ni18-in.github.io/ni18/images/ni18-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 
-    <!-- Custom Styles -->
-    <link rel="stylesheet" href="style.css">
-    
-    <meta name="theme-color" content="#0f52ba">
-    <meta name="color-scheme" content="light dark">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ni18_in">
+  <meta name="twitter:title" content="C-DAC Center Finder — Cutoffs &amp; Placements | NI18">
+  <meta name="twitter:description" content="Search and filter 16 major C-DAC institutes by city, course, cutoff rank, and placement percentage.">
+  <meta name="twitter:image" content="https://ni18-in.github.io/ni18/images/ni18-og.jpg">
+
+  <!-- Icons & Manifest -->
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..700;1,400..700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "C-DAC Center Finder",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "All",
+        "url": "https://ni18-in.github.io/ni18/c-dac-center-finder.html",
+        "description": "Interactive lookup tool for approximate cutoff ranks and placement rates across 16 C-DAC training centers in India.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ni18-in.github.io/ni18/" },
+          { "@type": "ListItem", "position": 2, "name": "C-DAC Center Finder", "item": "https://ni18-in.github.io/ni18/c-dac-center-finder.html" }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
-<body>
 
-    <!-- Navbar Placeholder -->
-    <!-- Top App Bar -->
-<header class="fixed top surface elev-1 z-50">
-    <nav class="responsive">
-        <!-- Mobile menu toggle -->
-        <button class="circle transparent large md:hidden" onclick="ui('#mobile-menu')" aria-label="Toggle Navigation Menu">
-            <i>menu</i>
-        </button>
-        
-        <!-- Brand Title & Logo -->
-        <a href="index.html" class="row items-center gap">
-            <img src="images/ni18_logo.png" alt="NI18 Logo" width="36" height="36" fetchpriority="high" class="circle bg-white p-1 border border-outline-variant/30">
-            <h5 class="bold font-display max">NI18</h5>
-        </a>
-        
-        <div class="max"></div>
-        
-        <!-- Desktop Nav Bar -->
-        <div class="hidden md:flex row gap">
-            <a href="index.html" class="button transparent nav-link">Home</a>
-            <a href="index.html#services" class="button transparent nav-link">Services</a>
-            <a href="blogs.html" class="button transparent nav-link">Blogs</a>
-            <a href="about.html" class="button transparent nav-link">About</a>
-            <a href="contact.html" class="button transparent nav-link">Contact</a>
-            <a href="c-dac-center-finder.html" class="button transparent nav-link">C-DAC Finder</a>
-        </div>
+<body>
+  <!-- NI18:HEADER:START -->
+<a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand" aria-label="NI18 — Home">
+      <svg class="brand-mark" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="#0d1117"/>
+        <path d="M22 14L50 11L46 50L18 53Z" fill="#1248d4"/>
+        <text x="32" y="41" text-anchor="middle" font-family="'Space Grotesk', system-ui, sans-serif" font-weight="800" font-size="24" letter-spacing="-1.5" fill="#ffffff">ni18</text>
+      </svg>
+      <span class="brand-name">
+        <span>NI18</span>
+        <span class="brand-sub">Studio</span>
+      </span>
+    </a>
+
+    <nav class="nav-primary" aria-label="Primary">
+      <ul>
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="index.html#services" class="nav-link">Services</a></li>
+        <li><a href="apps.html" class="nav-link">Apps</a></li>
+        <li><a href="blogs.html" class="nav-link">Blogs</a></li>
+        <li><a href="c-dac-center-finder.html" class="nav-link" aria-current="page">C-DAC Finder</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
     </nav>
+
+    <div class="header-actions">
+      <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-label="Toggle color theme">
+        <span class="theme-opt-dark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <span class="visually-hidden">Switch to dark theme</span>
+        </span>
+        <span class="theme-opt-light">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <span class="visually-hidden">Switch to light theme</span>
+        </span>
+      </button>
+
+      <a href="contact.html" class="btn btn-ink btn-sm header-cta">Start a Project</a>
+
+      <button type="button" class="icon-btn menu-toggle" data-drawer-open aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"/>
+          <line x1="4" y1="12" x2="20" y2="12"/>
+          <line x1="4" y1="17" x2="20" y2="17"/>
+        </svg>
+      </button>
+    </div>
+  </div>
 </header>
 
-<!-- Mobile Navigation Drawer -->
-<nav class="left drawer" id="mobile-menu">
-    <header class="row items-center gap">
-        <img src="images/ni18_logo.png" alt="NI18 Logo" width="36" height="36" class="circle">
-        <h5 class="bold font-display">NI18</h5>
-        <div class="max"></div>
-        <button class="circle transparent" onclick="ui('#mobile-menu')"><i>close</i></button>
-    </header>
-    <a href="index.html" class="row gap mobile-nav-link"><i>home</i> <div>Home</div></a>
-    <a href="index.html#services" class="row gap mobile-nav-link"><i>dns</i> <div>Services</div></a>
-    <a href="blogs.html" class="row gap mobile-nav-link"><i>article</i> <div>Blogs</div></a>
-    <a href="about.html" class="row gap mobile-nav-link"><i>info</i> <div>About</div></a>
-    <a href="contact.html" class="row gap mobile-nav-link"><i>mail</i> <div>Contact</div></a>
-    <a href="c-dac-center-finder.html" class="row gap mobile-nav-link"><i>search</i> <div>C-DAC Finder</div></a>
-</nav>
-<div class="overlay" onclick="ui('#mobile-menu')"></div>
+<dialog class="drawer" id="mobile-menu" aria-label="Navigation menu">
+  <div class="drawer-scroller">
+    <nav class="drawer-sheet" aria-label="Mobile">
+      <div class="drawer-head">
+        <a href="index.html" class="brand" aria-label="NI18 — Home">
+          <svg class="brand-mark" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#0d1117"/>
+            <path d="M22 14L50 11L46 50L18 53Z" fill="#1248d4"/>
+            <text x="32" y="41" text-anchor="middle" font-family="'Space Grotesk', system-ui, sans-serif" font-weight="800" font-size="24" letter-spacing="-1.5" fill="#ffffff">ni18</text>
+          </svg>
+          <span class="brand-name"><span>NI18</span><span class="brand-sub">Studio</span></span>
+        </a>
+        <button type="button" class="icon-btn" data-drawer-close aria-label="Close menu" autofocus>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
 
-    <main class="responsive">
-        <!-- Hero Section -->
-        <section class="gradient-overlay-m3 padding round-extra-large margin-bottom text-center">
-            <div class="container">
-                <h1 class="bold font-display max-w-4xl mx-auto text-5xl">C-DAC Center Finder</h1>
-                <p class="margin-top max-w-3xl mx-auto text-lg">Lookup cutoff ranks, placement statistics, and course metrics for major C-DAC training centers in India.</p>
+      <div class="drawer-nav">
+        <a href="index.html" class="drawer-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span>Home</span>
+        </a>
+        <a href="index.html#services" class="drawer-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          <span>Services</span>
+        </a>
+        <a href="apps.html" class="drawer-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+          <span>Apps &amp; Tools</span>
+        </a>
+        <a href="blogs.html" class="drawer-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span>Blogs</span>
+        </a>
+        <a href="c-dac-center-finder.html" class="drawer-link" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span>C-DAC Finder</span>
+        </a>
+        <a href="best-blogs.html" class="drawer-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+          <span>Blog Archive</span>
+        </a>
+        <a href="about.html" class="drawer-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          <span>About</span>
+        </a>
+        <a href="contact.html" class="drawer-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <span>Contact</span>
+        </a>
+      </div>
+
+      <div class="drawer-foot">
+        <a href="contact.html" class="btn btn-primary btn-full">Start a Project</a>
+        <p class="status-line">info@ni18.in</p>
+      </div>
+    </nav>
+  </div>
+</dialog>
+<!-- NI18:HEADER:END -->
+
+  <main id="main-content" class="page-main" style="padding-block-start: var(--header-h);">
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="page-hero-inner">
+          <nav aria-label="Breadcrumb">
+            <ol class="breadcrumb">
+              <li><a href="index.html">Home</a></li>
+              <li aria-current="page">C-DAC Center Finder</li>
+            </ol>
+          </nav>
+          <h1>C-DAC Center Finder</h1>
+          <p class="hero-lead">Instantly compare approximate CCAT cutoff ranks and placement ranges across 16 C-DAC training centers — search by institute name, city, or course code.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap stack-lg">
+        <search class="toolbar" aria-label="Filter C-DAC centers">
+          <div class="toolbar-row">
+            <div class="search-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <label for="centerName" class="visually-hidden">Search by center, city, or course</label>
+              <input type="search" id="centerName" class="input" placeholder="Search center, city, or course (e.g., Pune, Sunbeam, DBDA)..." autocomplete="off">
+              <button type="button" id="centerClear" class="search-clear hidden" aria-label="Clear search">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" style="position:static;inline-size:16px;block-size:16px;"><path d="M18 6 6 18M6 6l12 12"/></svg>
+              </button>
             </div>
-        </section>
 
-        <!-- Search Area -->
-        <section class="padding">
-            <div class="container">
-                <div class="padding border round-extra-large">
-                    <form id="searchForm" class="row responsive gap">
-                        <div class="max field label outline round prefix">
-                            <i>search</i>
-                            <input type="text" id="centerName" placeholder=" ">
-                            <label for="centerName">Enter center name (e.g., C-DAC Pune, Sunbeam)</label>
-                        </div>
-                        <button type="submit" class="button large round">
-                            <span>Search Center</span>
-                        </button>
-                    </form>
-                </div>
+            <div style="min-inline-size: 200px;">
+              <label for="sortSelect" class="visually-hidden">Sort centers</label>
+              <select id="sortSelect" class="select" style="border-radius: var(--radius-pill);">
+                <option value="name">Sort: Name (A–Z)</option>
+                <option value="placement">Sort: Highest Placement</option>
+                <option value="cutoff">Sort: Lowest DAC Cutoff</option>
+              </select>
             </div>
-        </section>
+          </div>
 
-        <!-- Loader -->
-        <div id="loader" class="center-align padding hidden">
-            <progress class="circle"></progress>
+          <div class="toolbar-row" style="justify-content: space-between;">
+            <div class="chip-row" role="group" aria-label="Filter by city" id="cityFilters">
+              <button type="button" class="filter-chip" data-city="all" aria-pressed="true">All Cities</button>
+              <button type="button" class="filter-chip" data-city="Pune" aria-pressed="false">Pune</button>
+              <button type="button" class="filter-chip" data-city="Mumbai" aria-pressed="false">Mumbai</button>
+              <button type="button" class="filter-chip" data-city="Bengaluru" aria-pressed="false">Bengaluru</button>
+              <button type="button" class="filter-chip" data-city="Hyderabad" aria-pressed="false">Hyderabad</button>
+              <button type="button" class="filter-chip" data-city="Noida" aria-pressed="false">Noida</button>
+              <button type="button" class="filter-chip" data-city="Karad" aria-pressed="false">Karad</button>
+            </div>
+            <span id="resultCount" class="status-line" aria-live="polite">16 centers</span>
+          </div>
+        </search>
+
+        <div id="results" class="grid-2">
+          <noscript>
+            <div class="notice">Enable JavaScript to use interactive filtering and sorting, or view the complete reference guide on <a href="https://blog.ni18.in/cdac-institute-finder/" target="_blank" rel="noopener noreferrer" style="color: var(--accent); font-weight: 600;">blog.ni18.in</a>.</div>
+          </noscript>
         </div>
 
-        <!-- Results Section -->
-        <section class="padding">
-            <div class="container">
-                <div id="results" class="grid"></div>
-            </div>
-        </section>
+        <div class="notice">
+          <p><strong>Note:</strong> Cutoffs and placement ranges are approximate reference estimates. Always verify the latest seat matrix, fees, and counseling details on the official C-DAC portal. Tool referred from <a href="https://blog.ni18.in/cdac-institute-finder/" target="_blank" rel="noopener noreferrer" style="color: var(--accent); font-weight: 600;">C-DAC Institute Finder</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
 
-        <!-- Attribution -->
-        <section class="padding text-center">
-            <div class="container border-top padding-top">
-                <p>This tool is referred from: <a href="https://blog.ni18.in/cdac-institute-finder/" target="_blank" rel="noopener noreferrer" class="bold text-primary">C-DAC Institute Finder <i class="ri-external-link-line align-middle"></i></a></p>
-            </div>
-        </section>
-    </main>
+  <!-- NI18:FOOTER:START -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="stack-sm">
+        <a href="index.html" class="brand" aria-label="NI18 — Home">
+          <svg class="brand-mark" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#0d1117"/>
+            <path d="M22 14L50 11L46 50L18 53Z" fill="#1248d4"/>
+            <text x="32" y="41" text-anchor="middle" font-family="'Space Grotesk', system-ui, sans-serif" font-weight="800" font-size="24" letter-spacing="-1.5" fill="#ffffff">ni18</text>
+          </svg>
+          <span class="brand-name"><span>NI18</span><span class="brand-sub">Studio</span></span>
+        </a>
+        <p class="text-muted" style="max-inline-size: 34ch;">Engineering-led digital studio specializing in custom software, Salesforce Commerce Cloud, SEO growth, and practical developer tools.</p>
+        <p><a href="mailto:info@ni18.in" style="font-weight: 600; color: var(--accent);">info@ni18.in</a></p>
+      </div>
 
-    <!-- Footer placeholder -->
-    <footer class="padding primary-container margin-top">
-    <div class="grid">
-        <div class="s12 m4">
-            <h5 class="bold font-display">NI18</h5>
-            <p class="margin-top">Innovative technology solutions for a digital-first world. We empower businesses to grow, optimize, and succeed through cutting-edge software engineering and digital transformation.</p>
+      <div>
+        <h2 class="footer-heading">Studio</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="footer-heading">Tools &amp; Reading</h2>
+        <ul class="footer-links">
+          <li><a href="apps.html">Apps &amp; Tools Hub</a></li>
+          <li><a href="blogs.html">Tech Blog</a></li>
+          <li><a href="c-dac-center-finder.html">C-DAC Center Finder</a></li>
+          <li><a href="best-blogs.html">430+ Post Archive</a></li>
+          <li><a href="https://blog.ni18.in/" target="_blank" rel="noopener noreferrer">blog.ni18.in</a></li>
+        </ul>
+      </div>
+
+      <div class="stack-sm">
+        <h2 class="footer-heading">Connect</h2>
+        <div class="social-row">
+          <a href="https://www.linkedin.com/company/ni18" aria-label="NI18 on LinkedIn" target="_blank" rel="noopener noreferrer" class="social-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          </a>
+          <a href="https://x.com/ni18_in" aria-label="NI18 on X" target="_blank" rel="noopener noreferrer" class="social-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://github.com/ni18-in" aria-label="NI18 on GitHub" target="_blank" rel="noopener noreferrer" class="social-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@ni18_in" aria-label="NI18 on YouTube" target="_blank" rel="noopener noreferrer" class="social-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/ni18.in/" aria-label="NI18 on Instagram" target="_blank" rel="noopener noreferrer" class="social-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
         </div>
-        <div class="s12 m4">
-            <h6 class="bold font-display">Quick Links</h6>
-            <nav class="vertical margin-top">
-                <a href="index.html" class="row gap"><i>home</i> <span>Home</span></a>
-                <a href="index.html#services" class="row gap"><i>dns</i> <span>Services</span></a>
-                <a href="blogs.html" class="row gap"><i>article</i> <span>Blogs</span></a>
-                <a href="about.html" class="row gap"><i>info</i> <span>About Us</span></a>
-                <a href="contact.html" class="row gap"><i>mail</i> <span>Contact</span></a>
-                <a href="privacy-policy.html" class="row gap"><i>security</i> <span>Privacy Policy</span></a>
-                <a href="terms-of-service.html" class="row gap"><i>gavel</i> <span>Terms of Service</span></a>
-            </nav>
-        </div>
-        <div class="s12 m4">
-            <h6 class="bold font-display">Connect With Us</h6>
-            <div class="row gap margin-top">
-                <a href="https://www.linkedin.com/company/ni18" aria-label="NI18 LinkedIn Profile" target="_blank" rel="noopener noreferrer" class="button circle transparent large"><i>link</i></a>
-                <a href="https://x.com/ni18_in" aria-label="NI18 Twitter Profile" target="_blank" rel="noopener noreferrer" class="button circle transparent large"><i>chat</i></a>
-                <a href="https://github.com/ni18-in" aria-label="NI18 GitHub Profile" target="_blank" rel="noopener noreferrer" class="button circle transparent large"><i>folder</i></a>
-            </div>
-            <p class="margin-top">Email: <a href="mailto:info@ni18.in" class="bold">info@ni18.in</a></p>
-        </div>
+        <ul class="footer-links">
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-of-service.html">Terms of Service</a></li>
+        </ul>
+      </div>
     </div>
-    <hr class="margin-vertical">
-    <div class="row align-center justify-between">
-        <p class="text-sm">© <span id="currentYear"></span> NI18. All Rights Reserved. Crafted with <i>favorite</i> by NI18.</p>
-        <p class="text-sm">For optimal experience, please ensure JavaScript is enabled.</p>
+
+    <div class="footer-bottom">
+      <p>© <span id="currentYear">2027</span> NI18. All rights reserved.</p>
+      <p class="mono" style="font-size: 0.76rem;">Built for speed, clarity &amp; accessibility.</p>
     </div>
+  </div>
 </footer>
 
+<button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 19V5M5 12l7-7 7 7"/>
+  </svg>
+</button>
+<!-- NI18:FOOTER:END -->
 
+  <script src="script.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const CENTERS = [
+        {
+          name: 'C-DAC ACTS Pune',
+          city: 'Pune',
+          placement: 'Approximately 90% to 96% across all courses',
+          placementScore: 93,
+          dacRank: 600,
+          courses: [
+            ['DAC', 'Under 600–650'],
+            ['DBDA', 'Under 500–750'],
+            ['DESD', 'Under 250–400'],
+            ['DITISS', 'Under 1400–2000'],
+            ['IOT', 'Under 2800–3200']
+          ]
+        },
+        {
+          name: 'Sunbeam Pune',
+          city: 'Pune',
+          placement: 'Approximately 82% to 90% across all courses',
+          placementScore: 86,
+          dacRank: 900,
+          courses: [
+            ['DAC', 'Under 900–1000'],
+            ['DESD', 'Under 700–800'],
+            ['DBDA', 'Under 1800–2000'],
+            ['DITISS', 'Under 2400–3000'],
+            ['DMC', 'Under 3200–3500']
+          ]
+        },
+        {
+          name: 'VITA Mumbai',
+          city: 'Mumbai',
+          placement: 'DAC: 95% to 99%, DBDA: 88% to 92%',
+          placementScore: 97,
+          dacRank: 1600,
+          courses: [
+            ['DAC', 'Under 1600–2000'],
+            ['DBDA', 'Under 3000–3500']
+          ]
+        },
+        {
+          name: 'IACSD Akurdi Pune',
+          city: 'Pune',
+          placement: 'Approximately 80% to 85% across all courses',
+          placementScore: 82.5,
+          dacRank: 1600,
+          courses: [
+            ['DAC', 'Under 1600–1800'],
+            ['DBDA', 'Under 2300–2500'],
+            ['DITISS', 'Under 3500–4000']
+          ]
+        },
+        {
+          name: 'Sunbeam Karad',
+          city: 'Karad',
+          placement: 'Approximately 85% to 90%',
+          placementScore: 87.5,
+          dacRank: 2000,
+          courses: [['DAC', 'Under 2000–2500']]
+        },
+        {
+          name: 'Know IT Pune',
+          city: 'Pune',
+          placement: 'Approximately 70%',
+          placementScore: 70,
+          dacRank: 2100,
+          courses: [['DAC', 'Under 2100']]
+        },
+        {
+          name: 'IET Pune',
+          city: 'Pune',
+          placement: 'Approximately 65%',
+          placementScore: 65,
+          dacRank: 2800,
+          courses: [['DAC', 'Under 2800']]
+        },
+        {
+          name: 'Infoway Pune',
+          city: 'Pune',
+          placement: 'Approximately 60%',
+          placementScore: 60,
+          dacRank: 3200,
+          courses: [['DAC', 'Under 3200']]
+        },
+        {
+          name: 'C-DAC Knowledge Park Bengaluru',
+          city: 'Bengaluru',
+          placement: 'Approximately 80% to 85% across all courses',
+          placementScore: 82.5,
+          dacRank: 1300,
+          courses: [
+            ['DAC', 'Under 1300–1500'],
+            ['DBDA', 'Under 2800–3000'],
+            ['IOT', 'Under 3200–3500']
+          ]
+        },
+        {
+          name: 'C-DAC E-City Bengaluru',
+          city: 'Bengaluru',
+          placement: 'Approximately 70% to 80% across all courses',
+          placementScore: 75,
+          dacRank: 2200,
+          courses: [
+            ['DAC', 'Under 2200–2500'],
+            ['DESD', 'Under 2500–3000']
+          ]
+        },
+        {
+          name: 'C-DAC Hyderabad',
+          city: 'Hyderabad',
+          placement: 'Approximately 80% to 90% across all courses',
+          placementScore: 85,
+          dacRank: 2500,
+          courses: [
+            ['DAC', 'Under 2500–3000'],
+            ['DESD', 'Under 650–700']
+          ]
+        },
+        {
+          name: 'C-DAC Noida',
+          city: 'Noida',
+          placement: 'Approximately 78%',
+          placementScore: 78,
+          dacRank: 6100,
+          courses: [['DAC', 'Under 6100']]
+        },
+        {
+          name: 'C-DAC Kharghar Navi Mumbai',
+          city: 'Mumbai',
+          placement: 'Approximately 80% to 85%',
+          placementScore: 82.5,
+          dacRank: 2000,
+          courses: [['DAC', 'Under 2000–2300']]
+        },
+        {
+          name: 'C-DAC JUHU Mumbai',
+          city: 'Mumbai',
+          placement: 'Approximately 80%',
+          placementScore: 80,
+          dacRank: 2500,
+          courses: [['DAC', 'Under 2500–3500']]
+        },
+        {
+          name: 'YCP Mumbai',
+          city: 'Mumbai',
+          placement: 'Approximately 75%',
+          placementScore: 75,
+          dacRank: 4500,
+          courses: [['DAC', 'Under 4500']]
+        },
+        {
+          name: 'MET Mumbai',
+          city: 'Mumbai',
+          placement: 'Approximately 78%',
+          placementScore: 78,
+          dacRank: 3400,
+          courses: [['DAC', 'Under 3400']]
+        }
+      ];
 
+      const input = document.getElementById('centerName');
+      const clearBtn = document.getElementById('centerClear');
+      const sortSelect = document.getElementById('sortSelect');
+      const countEl = document.getElementById('resultCount');
+      const results = document.getElementById('results');
+      const cityButtons = [...document.querySelectorAll('#cityFilters [data-city]')];
+      let activeCity = 'all';
 
+      function render() {
+        const q = (input.value || '').trim().toLowerCase();
+        clearBtn.classList.toggle('hidden', q.length === 0);
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    <script src="script.js" defer></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const mockData = {
-                "C-DAC ACTS Pune": {
-                    "cutoff": "DAC: Under 600-650, DESD: Under 250-400, DITISS: Under 1400-2000, IOT: Under 2800-3200, DBDA: Under 500-750",
-                    "placement": "Approximately 90% to 96% across all courses"
-                },
-                "Sunbeam Pune": {
-                    "cutoff": "DAC: Under 900-1000, DESD: Under 700-800, DITISS: Under 2400-3000, DMC: Under 3200-3500, DBDA: Under 1800-2000",
-                    "placement": "Approximately 82% to 90% across all courses"
-                },
-                "IACSD Akurdi Pune": {
-                    "cutoff": "DAC: Under 1600-1800, DITISS: Under 3500-4000, DBDA: Under 2300-2500",
-                    "placement": "Approximately 80% to 85% across all courses"
-                },
-                "Sunbeam Karad": {
-                    "cutoff": "DAC: Under 2000-2500",
-                    "placement": "Approximately 85% to 90%"
-                },
-                "Know IT Pune": {
-                    "cutoff": "DAC: Under 2100",
-                    "placement": "Approximately 70%"
-                },
-                "IET Pune": {
-                    "cutoff": "DAC: Under 2800",
-                    "placement": "Approximately 65%"
-                },
-                "Infoway Pune": {
-                    "cutoff": "DAC: Under 3200",
-                    "placement": "Approximately 60%"
-                },
-                "C-DAC Knowledge Park Bengaluru": {
-                    "cutoff": "DAC: Under 1300-1500, IOT: Under 3200-3500, DBDA: Under 2800-3000",
-                    "placement": "Approximately 80% to 85% across all courses"
-                },
-                "C-DAC E-City Bengaluru": {
-                    "cutoff": "DAC: Under 2200-2500, DESD: Under 2500-3000",
-                    "placement": "Approximately 70% to 80% across all courses"
-                },
-                "C-DAC Hyderabad": {
-                    "cutoff": "DAC: Under 2500-3000, DESD: Under 650-700",
-                    "placement": "Approximately 80% to 90% across all courses"
-                },
-                "C-DAC Noida": {
-                    "cutoff": "DAC: Under 6100",
-                    "placement": "Approximately 78%"
-                },
-                "VITA Mumbai": {
-                    "cutoff": "DAC: Under 1600-2000, DBDA: Under 3000-3500",
-                    "placement": "DAC: 95% to 99%, DBDA: 88% to 92%"
-                },
-                "C-DAC Kharghar Navi Mumbai": {
-                    "cutoff": "DAC: Under 2000-2300",
-                    "placement": "Approximately 80% to 85%"
-                },
-                "C-DAC JUHU Mumbai": {
-                    "cutoff": "DAC: Under 2500-3500",
-                    "placement": "Approximately 80%"
-                },
-                "YCP Mumbai": {
-                    "cutoff": "DAC: Under 4500",
-                    "placement": "Approximately 75%"
-                },
-                "MET Mumbai": {
-                    "cutoff": "DAC: Under 3400",
-                    "placement": "Approximately 78%"
-                }
-            };
-
-            const resultsContainer = document.getElementById('results');
-            const searchForm = document.getElementById('searchForm');
-            const centerInput = document.getElementById('centerName');
-            const loader = document.getElementById('loader');
-
-            const displayCenters = (centers) => {
-                resultsContainer.innerHTML = '';
-                if (centers.length === 0) {
-                    resultsContainer.innerHTML = `
-                        <div class="s12 padding error-container text-error center-align border round-large">
-                            <i>error</i>
-                            <span>No C-DAC Center found matching your query.</span>
-                        </div>
-                    `;
-                } else {
-                    centers.forEach(center => {
-                        const card = document.createElement('div');
-                        card.className = "s12 m6";
-                        card.innerHTML = `
-                            <article class="card padding border card-hover flex flex-col justify-between" style="height: 100%;">
-                                <h5 class="bold font-display text-primary margin-bottom">${center.name}</h5>
-                                <div class="vertical gap">
-                                    <div>
-                                        <span class="text-xs bold uppercase text-on-surface-variant block">Cutoff Ranks</span>
-                                        <p class="text-sm leading-relaxed">${center.data.cutoff}</p>
-                                    </div>
-                                    <div class="margin-top">
-                                        <span class="text-xs bold uppercase text-on-surface-variant block">Placement Overview</span>
-                                        <p class="text-sm leading-relaxed">${center.data.placement}</p>
-                                    </div>
-                                </div>
-                            </article>
-                        `;
-                        resultsContainer.appendChild(card);
-                    });
-                }
-            };
-
-            const getFilteredCenters = (query) => {
-                return new Promise((resolve) => {
-                    setTimeout(() => {
-                        const cleanQuery = query.toLowerCase().trim();
-                        if (!cleanQuery) {
-                            const all = Object.keys(mockData).map(name => ({ name, data: mockData[name] }));
-                            resolve(all);
-                            return;
-                        }
-
-                        const filtered = Object.keys(mockData)
-                            .filter(name => name.toLowerCase().includes(cleanQuery))
-                            .map(name => ({ name, data: mockData[name] }));
-                        resolve(filtered);
-                    }, 300);
-                });
-            };
-
-            // Initial load - display all centers
-            loader.style.display = 'flex';
-            getFilteredCenters('').then(centers => {
-                loader.style.display = 'none';
-                displayCenters(centers);
-            });
-
-            // Form Submit Search
-            searchForm.addEventListener('submit', (event) => {
-                event.preventDefault();
-                const query = centerInput.value;
-                loader.style.display = 'flex';
-                resultsContainer.innerHTML = '';
-                getFilteredCenters(query).then(centers => {
-                    loader.style.display = 'none';
-                    displayCenters(centers);
-                });
-            });
+        let list = CENTERS.filter((c) => {
+          if (activeCity !== 'all' && c.city !== activeCity) return false;
+          if (!q) return true;
+          const haystack = `${c.name} ${c.city} ${c.courses.map((x) => x.join(' ')).join(' ')}`.toLowerCase();
+          return haystack.includes(q);
         });
-    </script>
+
+        const mode = sortSelect.value;
+        list = [...list].sort((a, b) => {
+          if (mode === 'placement') return b.placementScore - a.placementScore;
+          if (mode === 'cutoff') return a.dacRank - b.dacRank;
+          return a.name.localeCompare(b.name);
+        });
+
+        countEl.textContent = `${list.length} ${list.length === 1 ? 'center' : 'centers'}`;
+        results.replaceChildren();
+
+        if (list.length === 0) {
+          const empty = document.createElement('div');
+          empty.className = 'empty-state';
+          const h3 = document.createElement('h3');
+          h3.textContent = 'No matching C-DAC center found';
+          const p = document.createElement('p');
+          p.className = 'text-muted';
+          p.textContent = 'Try searching by city (Pune, Mumbai, Bengaluru), institute, or course (DAC, DBDA, DESD).';
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'btn btn-outline btn-sm';
+          btn.textContent = 'Reset filters';
+          btn.addEventListener('click', () => {
+            input.value = '';
+            activeCity = 'all';
+            cityButtons.forEach((b) => b.setAttribute('aria-pressed', String(b.getAttribute('data-city') === 'all')));
+            render();
+          });
+          empty.append(h3, p, btn);
+          results.appendChild(empty);
+          return;
+        }
+
+        const frag = document.createDocumentFragment();
+        for (const center of list) {
+          const card = document.createElement('article');
+          card.className = 'center-card';
+
+          const top = document.createElement('div');
+          top.className = 'bento-top';
+          const cityTag = document.createElement('span');
+          cityTag.className = 'tag accent';
+          cityTag.textContent = center.city;
+          const pctLabel = document.createElement('span');
+          pctLabel.className = 'card-index';
+          pctLabel.textContent = `~${Math.round(center.placementScore)}% avg`;
+          top.append(cityTag, pctLabel);
+
+          const h2 = document.createElement('h2');
+          h2.style.fontSize = 'clamp(1.18rem, 1.05rem + 0.45vw, 1.4rem)';
+          h2.textContent = center.name;
+
+          const cutoffHeading = document.createElement('span');
+          cutoffHeading.className = 'card-index';
+          cutoffHeading.textContent = 'APPROX. CCAT CUTOFF RANKS';
+
+          const ul = document.createElement('ul');
+          ul.className = 'cutoff-list';
+          for (const [course, rank] of center.courses) {
+            const li = document.createElement('li');
+            li.className = 'cutoff-item';
+            const cSpan = document.createElement('span');
+            cSpan.className = 'cutoff-course';
+            cSpan.textContent = course;
+            const rSpan = document.createElement('span');
+            rSpan.className = 'cutoff-rank';
+            rSpan.textContent = rank;
+            li.append(cSpan, rSpan);
+            ul.appendChild(li);
+          }
+
+          const placeWrap = document.createElement('div');
+          placeWrap.className = 'stack-xs';
+          placeWrap.style.marginBlockStart = 'auto';
+
+          const placeHead = document.createElement('div');
+          placeHead.className = 'bento-top';
+          const pLbl = document.createElement('span');
+          pLbl.className = 'card-index';
+          pLbl.textContent = 'PLACEMENT OVERVIEW';
+          placeHead.appendChild(pLbl);
+
+          const bar = document.createElement('div');
+          bar.className = 'placement-bar';
+          bar.setAttribute('aria-hidden', 'true');
+          const fill = document.createElement('span');
+          fill.className = 'placement-fill';
+          fill.style.setProperty('--pct', `${Math.min(100, center.placementScore)}%`);
+          bar.appendChild(fill);
+
+          const pText = document.createElement('p');
+          pText.className = 'text-muted';
+          pText.style.fontSize = '0.92rem';
+          pText.textContent = center.placement;
+
+          placeWrap.append(placeHead, bar, pText);
+          card.append(top, h2, cutoffHeading, ul, placeWrap);
+          frag.appendChild(card);
+        }
+        results.appendChild(frag);
+      }
+
+      input.addEventListener('input', render);
+      sortSelect.addEventListener('change', render);
+      clearBtn.addEventListener('click', () => {
+        input.value = '';
+        input.focus();
+        render();
+      });
+
+      cityButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeCity = btn.getAttribute('data-city') || 'all';
+          cityButtons.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+          render();
+        });
+      });
+
+      render();
+    });
+  </script>
 </body>
+
 </html>

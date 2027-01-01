@@ -5,107 +5,87 @@ const rootDir = path.resolve(__dirname, '..');
 const componentsDir = path.join(rootDir, 'components');
 const blogsDir = path.join(rootDir, 'blogs');
 
-const headerPath = path.join(componentsDir, 'header.html');
-const footerPath = path.join(componentsDir, 'footer.html');
+const headerTemplate = fs.readFileSync(path.join(componentsDir, 'header.html'), 'utf8').trim();
+const footerTemplate = fs.readFileSync(path.join(componentsDir, 'footer.html'), 'utf8').trim();
 
-let headerContent = '';
-let footerContent = '';
+const LOCAL_PAGES = [
+  'index.html',
+  'about.html',
+  'apps.html',
+  'blogs.html',
+  'contact.html',
+  'c-dac-center-finder.html',
+  'best-blogs.html',
+  'privacy-policy.html',
+  'terms-of-service.html',
+  '404.html'
+];
 
-// Helper to rewrite paths for nested files (depth > 0)
-function adjustPaths(htmlContent, depth) {
-    if (depth === 0) return htmlContent;
-    const prefix = '../'.repeat(depth);
-    
-    // Regexp targets: local html files, logo images, custom scripts
-    return htmlContent
-        .replace(/href="(index\.html|about\.html|blogs\.html|contact\.html|c-dac-center-finder\.html|simple-javascript-compiler\.html|privacy-policy\.html|terms-of-service\.html)(#[a-zA-Z0-9_\-]+)?"/g, `href="${prefix}$1$2"`)
-        .replace(/src="(images\/[^"]+|script\.js)"/g, `src="${prefix}$1"`);
+function adjustPaths(html, depth) {
+  if (depth === 0) return html;
+  const prefix = '../'.repeat(depth);
+  const pageList = LOCAL_PAGES.map(p => p.replace(/\./g, '\\.')).join('|');
+  const hrefRe = new RegExp(`href="(${pageList})(#[a-zA-Z0-9_\\-]+)?"`, 'g');
+  return html
+    .replace(hrefRe, (_, page, hash) => `href="${prefix}${page}${hash || ''}"`)
+    .replace(/src="(images\/[^"]+|script\.js)"/g, (_, asset) => `src="${prefix}${asset}"`);
 }
 
-function processFile(filePath, isBlog = false) {
-    if (!fs.existsSync(filePath)) {
-        console.warn(`File not found: ${filePath}`);
-        return;
-    }
-
-    let content = fs.readFileSync(filePath, 'utf8');
-    const depth = isBlog ? 1 : 0;
-    
-    const localHeader = adjustPaths(headerContent, depth);
-    const localFooter = adjustPaths(footerContent, depth);
-
-    let changed = false;
-
-    // 1. Inject or replace Header
-    if (content.includes('<div id="navbar-placeholder"></div>')) {
-        content = content.replace('<div id="navbar-placeholder"></div>', localHeader);
-        console.log(`Injected header placeholder in ${path.basename(filePath)}`);
-        changed = true;
-    } else if (content.includes('<nav id="mainNavbar"')) {
-        // If navbar already exists, replace it with updated version
-        content = content.replace(/<nav id="mainNavbar"[\s\S]*?<\/nav>/, localHeader);
-        console.log(`Updated existing legacy header in ${path.basename(filePath)}`);
-        changed = true;
-    } else if (/(?:<!-- Top App Bar -->\s*)?<header class="fixed top[\s\S]*?<nav class="left drawer" id="mobile-menu">[\s\S]*?<\/nav>/.test(content)) {
-        content = content.replace(/(?:<!-- Top App Bar -->\s*)?<header class="fixed top[\s\S]*?<nav class="left drawer" id="mobile-menu">[\s\S]*?<\/nav>/, localHeader);
-        console.log(`Updated existing BeerCSS header in ${path.basename(filePath)}`);
-        changed = true;
-    }
-
-    // 2. Inject or replace Footer
-    if (content.includes('<div id="footer-placeholder"></div>')) {
-        content = content.replace('<div id="footer-placeholder"></div>', localFooter);
-        console.log(`Injected footer placeholder in ${path.basename(filePath)}`);
-        changed = true;
-    } else if (content.includes('<footer')) {
-        // If footer already exists, replace it with updated version
-        content = content.replace(/<footer[\s\S]*?<\/footer>/, localFooter);
-        console.log(`Updated existing footer in ${path.basename(filePath)}`);
-        changed = true;
-    }
-
-    // 3. Update Back to Top button if present in older files
-    if (content.includes('backToTopBtn')) {
-        // Let's strip any duplicated backToTopBtn outside the footer, since footer.html contains it
-        content = content.replace(/<button[^>]*id="backToTopBtn"[\s\S]*?<\/button>/g, '');
-        content = content.replace(/<!-- Back to Top (?:M3 Floating Action Button \(FAB\)|FAB) -->/gi, '');
-        changed = true;
-    }
-
-    if (changed) {
-        fs.writeFileSync(filePath, content, 'utf8');
-    }
+function markActiveNav(headerHtml, pageName, isBlog) {
+  const target = isBlog ? 'blogs.html' : pageName;
+  // Clear any existing aria-current="page"
+  let out = headerHtml.replace(/\saria-current="page"/g, '');
+  // Match exact href (no hash) inside nav-link or drawer-link
+  const escaped = target.replace(/\./g, '\\.');
+  const re = new RegExp(`(href="(?:\\.\\.\\/)*${escaped}"\\s+class="(?:nav-link|drawer-link)")`, 'g');
+  out = out.replace(re, '$1 aria-current="page"');
+  return out;
 }
 
-try {
-    headerContent = fs.readFileSync(headerPath, 'utf8');
-    footerContent = fs.readFileSync(footerPath, 'utf8');
+function syncFile(filePath, depth) {
+  if (!fs.existsSync(filePath)) return false;
+  let content = fs.readFileSync(filePath, 'utf8');
+  if (!content.trim()) return false;
 
-    // 1. Process root pages
-    const rootFiles = [
-        'index.html',
-        'about.html',
-        'blogs.html',
-        'contact.html',
-        'c-dac-center-finder.html',
-        'best-blogs.html',
-        'privacy-policy.html',
-        'terms-of-service.html'
-    ];
+  const pageName = path.basename(filePath);
+  const isBlog = depth > 0;
+  const localHeader = markActiveNav(adjustPaths(headerTemplate, depth), pageName, isBlog);
+  const localFooter = adjustPaths(footerTemplate, depth);
 
-    rootFiles.forEach(file => {
-        processFile(path.join(rootDir, file), false);
-    });
+  let updated = content;
 
-    // 2. Process blog pages dynamically
-    if (fs.existsSync(blogsDir)) {
-        const blogFiles = fs.readdirSync(blogsDir).filter(file => path.extname(file) === '.html');
-        blogFiles.forEach(file => {
-            processFile(path.join(blogsDir, file), true);
-        });
-    }
+  // Replace between explicit build markers if present
+  if (updated.includes('<!-- NI18:HEADER:START -->') && updated.includes('<!-- NI18:HEADER:END -->')) {
+    updated = updated.replace(
+      /<!-- NI18:HEADER:START -->[\s\S]*?<!-- NI18:HEADER:END -->/,
+      `<!-- NI18:HEADER:START -->\n${localHeader}\n<!-- NI18:HEADER:END -->`
+    );
+  }
 
-    console.log('Build complete.');
-} catch (err) {
-    console.error('Error during build:', err);
+  if (updated.includes('<!-- NI18:FOOTER:START -->') && updated.includes('<!-- NI18:FOOTER:END -->')) {
+    updated = updated.replace(
+      /<!-- NI18:FOOTER:START -->[\s\S]*?<!-- NI18:FOOTER:END -->/,
+      `<!-- NI18:FOOTER:START -->\n${localFooter}\n<!-- NI18:FOOTER:END -->`
+    );
+  }
+
+  if (updated !== content) {
+    fs.writeFileSync(filePath, updated, 'utf8');
+    console.log(`Synced: ${path.relative(rootDir, filePath)}`);
+    return true;
+  }
+  return false;
 }
+
+let count = 0;
+for (const file of LOCAL_PAGES) {
+  if (syncFile(path.join(rootDir, file), 0)) count++;
+}
+
+if (fs.existsSync(blogsDir)) {
+  for (const file of fs.readdirSync(blogsDir).filter(f => f.endsWith('.html'))) {
+    if (syncFile(path.join(blogsDir, file), 1)) count++;
+  }
+}
+
+console.log(`Build complete (${count} file(s) updated).`);
