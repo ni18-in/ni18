@@ -2,397 +2,700 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About NI18 & Our Tech Blog - NI18</title>
-    <meta name="description"
-        content="Learn more about NI18, our mission, values, and explore our insightful tech blog covering programming, AI, cybersecurity, and career development.">
-    <meta name="keywords"
-        content="NI18, about NI18, tech blog, software development blog, programming tutorials, AI insights, cybersecurity news, Salesforce Commerce Cloud, tech careers">
-    <meta name="author" content="NI18">
-    <link rel="canonical" href="https://ni18-in.github.io/ni18/blogs.html">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Blog &amp; Developer Guides — NI18</title>
+  <meta name="description" content="Explore practical tutorials, Android app guides, JavaScript &amp; TypeScript deep dives, AI tools, C-DAC career insights, and developer fixes curated by NI18.">
+  <meta name="author" content="NI18">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ni18-in.github.io/ni18/blogs.html">
 
-    <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="About NI18 & Our Tech Blog - NI18">
-    <meta property="og:description" content="Learn more about NI18 and explore our insightful tech blog.">
-    <meta property="og:image" content="https://ni18-in.github.io/ni18/images/ni18_og_image_about.png">
-    <meta property="og:url" content="https://ni18-in.github.io/ni18/blogs.html">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="NI18">
+  <meta name="color-scheme" content="light dark">
+  <script>try{document.querySelector('meta[name="color-scheme"]').content=localStorage.getItem("color-scheme")??"light dark";}catch{}</script>
+  <meta name="theme-color" content="#1248d4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a0d13" media="(prefers-color-scheme: dark)">
 
-    <!-- Twitter Card Meta Tags -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="About NI18 & Our Tech Blog - NI18">
-    <meta name="twitter:description" content="Learn more about NI18 and explore our insightful tech blog.">
-    <meta name="twitter:image" content="https://ni18-in.github.io/ni18/images/ni18_twitter_card_about.png">
-    <meta name="twitter:site" content="@ni18_in">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NI18">
+  <meta property="og:url" content="https://ni18-in.github.io/ni18/blogs.html">
+  <meta property="og:title" content="Tech Blog &amp; Developer Guides — NI18">
+  <meta property="og:description" content="Practical tutorials, Android app guides, JavaScript &amp; TypeScript comparisons, AI tools, C-DAC guides, and quick fixes.">
+  <meta property="og:image" content="https://ni18-in.github.io/ni18/images/ni18-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 
-    <!-- Favicon -->
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ni18_in">
+  <meta name="twitter:title" content="Tech Blog &amp; Developer Guides — NI18">
+  <meta name="twitter:description" content="Practical tutorials, Android app guides, JavaScript &amp; TypeScript comparisons, AI tools, C-DAC guides, and quick fixes.">
+  <meta name="twitter:image" content="https://ni18-in.github.io/ni18/images/ni18-og.jpg">
 
-    <!-- Google Fonts -->
-    <!-- DNS Preconnect / Prefetch Hints -->
-    <link rel="preconnect" href="https://blog.ni18.in" crossorigin>
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-    <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <!-- Icons & Manifest -->
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
 
-    <!-- Material Symbols Outlined icons -->
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..700;1,400..700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
 
-    <!-- Custom Styles -->
-    <link rel="stylesheet" href="style.css">
-    
-    <meta name="theme-color" content="#0f52ba">
-    <meta name="color-scheme" content="light dark">
-
-    <!-- JSON-LD Structured Data -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      "name": "About NI18 & Tech Blog",
-      "description": "Learn more about NI18 and explore our comprehensive tech blog.",
-      "url": "https://ni18-in.github.io/ni18/blogs.html",
-      "mainEntity": {
-        "@type": "ItemList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "url": "https://blog.ni18.in/"
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "name": "NI18 Tech Blog & Developer Guides",
+        "description": "Curated software engineering tutorials, Android apps, AI insights, C-DAC prep, and troubleshooting guides.",
+        "url": "https://ni18-in.github.io/ni18/blogs.html",
+        "publisher": {
+          "@type": "Organization",
+          "name": "NI18",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://ni18-in.github.io/ni18/images/icon-512.png"
           }
-        ]
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "NI18",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://ni18-in.github.io/ni18/images/ni18_logo.png"
         }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ni18-in.github.io/ni18/" },
+          { "@type": "ListItem", "position": 2, "name": "Blogs", "item": "https://ni18-in.github.io/ni18/blogs.html" }
+        ]
       }
-    }
-    </script>
+    ]
+  }
+  </script>
 </head>
 
 <body>
+  <!-- NI18:HEADER:START -->
+<a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand" aria-label="NI18 — Home">
+      <svg class="brand-mark" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="#0d1117"/>
+        <path d="M22 14L50 11L46 50L18 53Z" fill="#1248d4"/>
+        <text x="32" y="41" text-anchor="middle" font-family="'Space Grotesk', system-ui, sans-serif" font-weight="800" font-size="24" letter-spacing="-1.5" fill="#ffffff">ni18</text>
+      </svg>
+      <span class="brand-name">
+        <span>NI18</span>
+        <span class="brand-sub">Studio</span>
+      </span>
+    </a>
 
-    <!-- Navbar Placeholder -->
-    <!-- Top App Bar -->
-<header class="fixed top surface elev-1 z-50">
-    <nav class="responsive">
-        <!-- Mobile menu toggle -->
-        <button class="circle transparent large md:hidden" onclick="ui('#mobile-menu')" aria-label="Toggle Navigation Menu">
-            <i>menu</i>
-        </button>
-        
-        <!-- Brand Title & Logo -->
-        <a href="index.html" class="row items-center gap">
-            <img src="images/ni18_logo.png" alt="NI18 Logo" width="36" height="36" fetchpriority="high" class="circle bg-white p-1 border border-outline-variant/30">
-            <h5 class="bold font-display max">NI18</h5>
-        </a>
-        
-        <div class="max"></div>
-        
-        <!-- Desktop Nav Bar -->
-        <div class="hidden md:flex row gap">
-            <a href="index.html" class="button transparent nav-link">Home</a>
-            <a href="index.html#services" class="button transparent nav-link">Services</a>
-            <a href="blogs.html" class="button transparent nav-link">Blogs</a>
-            <a href="about.html" class="button transparent nav-link">About</a>
-            <a href="contact.html" class="button transparent nav-link">Contact</a>
-            <a href="c-dac-center-finder.html" class="button transparent nav-link">C-DAC Finder</a>
-        </div>
+    <nav class="nav-primary" aria-label="Primary">
+      <ul>
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="index.html#services" class="nav-link">Services</a></li>
+        <li><a href="apps.html" class="nav-link">Apps</a></li>
+        <li><a href="blogs.html" class="nav-link" aria-current="page">Blogs</a></li>
+        <li><a href="c-dac-center-finder.html" class="nav-link">C-DAC Finder</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
     </nav>
+
+    <div class="header-actions">
+      <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-label="Toggle color theme">
+        <span class="theme-opt-dark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <span class="visually-hidden">Switch to dark theme</span>
+        </span>
+        <span class="theme-opt-light">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <span class="visually-hidden">Switch to light theme</span>
+        </span>
+      </button>
+
+      <a href="contact.html" class="btn btn-ink btn-sm header-cta">Start a Project</a>
+
+      <button type="button" class="icon-btn menu-toggle" data-drawer-open aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"/>
+          <line x1="4" y1="12" x2="20" y2="12"/>
+          <line x1="4" y1="17" x2="20" y2="17"/>
+        </svg>
+      </button>
+    </div>
+  </div>
 </header>
 
-<!-- Mobile Navigation Drawer -->
-<nav class="left drawer" id="mobile-menu">
-    <header class="row items-center gap">
-        <img src="images/ni18_logo.png" alt="NI18 Logo" width="36" height="36" class="circle">
-        <h5 class="bold font-display">NI18</h5>
-        <div class="max"></div>
-        <button class="circle transparent" onclick="ui('#mobile-menu')"><i>close</i></button>
-    </header>
-    <a href="index.html" class="row gap mobile-nav-link"><i>home</i> <div>Home</div></a>
-    <a href="index.html#services" class="row gap mobile-nav-link"><i>dns</i> <div>Services</div></a>
-    <a href="blogs.html" class="row gap mobile-nav-link"><i>article</i> <div>Blogs</div></a>
-    <a href="about.html" class="row gap mobile-nav-link"><i>info</i> <div>About</div></a>
-    <a href="contact.html" class="row gap mobile-nav-link"><i>mail</i> <div>Contact</div></a>
-    <a href="c-dac-center-finder.html" class="row gap mobile-nav-link"><i>search</i> <div>C-DAC Finder</div></a>
-</nav>
-<div class="overlay" onclick="ui('#mobile-menu')"></div>
+<dialog class="drawer" id="mobile-menu" aria-label="Navigation menu">
+  <div class="drawer-scroller">
+    <nav class="drawer-sheet" aria-label="Mobile">
+      <div class="drawer-head">
+        <a href="index.html" class="brand" aria-label="NI18 — Home">
+          <svg class="brand-mark" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#0d1117"/>
+            <path d="M22 14L50 11L46 50L18 53Z" fill="#1248d4"/>
+            <text x="32" y="41" text-anchor="middle" font-family="'Space Grotesk', system-ui, sans-serif" font-weight="800" font-size="24" letter-spacing="-1.5" fill="#ffffff">ni18</text>
+          </svg>
+          <span class="brand-name"><span>NI18</span><span class="brand-sub">Studio</span></span>
+        </a>
+        <button type="button" class="icon-btn" data-drawer-close aria-label="Close menu" autofocus>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
 
-    <main class="responsive">
-        <!-- Page Header Section -->
-        <section class="gradient-overlay-m3 padding round-extra-large margin-bottom text-center">
-            <div class="container">
-                <h1 class="bold font-display max-w-4xl mx-auto text-5xl">About NI18 & Our Blog</h1>
-                <p class="margin-top max-w-3xl mx-auto text-lg">Discover our story, our values, and tech insights curated for enthusiasts and professionals alike.</p>
-            </div>
-        </section>
+      <div class="drawer-nav">
+        <a href="index.html" class="drawer-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span>Home</span>
+        </a>
+        <a href="index.html#services" class="drawer-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          <span>Services</span>
+        </a>
+        <a href="apps.html" class="drawer-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+          <span>Apps &amp; Tools</span>
+        </a>
+        <a href="blogs.html" class="drawer-link" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span>Blogs</span>
+        </a>
+        <a href="c-dac-center-finder.html" class="drawer-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span>C-DAC Finder</span>
+        </a>
+        <a href="best-blogs.html" class="drawer-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+          <span>Blog Archive</span>
+        </a>
+        <a href="about.html" class="drawer-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          <span>About</span>
+        </a>
+        <a href="contact.html" class="drawer-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <span>Contact</span>
+        </a>
+      </div>
 
-        <!-- Blog Introduction Section -->
-        <section id="blog-intro" class="padding surface-variant round-extra-large margin-top">
-            <div class="container">
-                <h2 class="bold font-display text-center margin-bottom">Welcome to the NI18 Tech Hub</h2>
-                <div class="grid">
-                    <div class="s12">
-                        <p>If you're looking to stay updated on the latest trends in technology, programming tutorials, or career development advice, <strong class="text-primary">NI18's</strong> blog is the place to be. This platform brings you a variety of content designed to help you navigate the world of tech, from beginner-friendly guides to expert-level insights.</p>
-                        
-                        <h4 class="bold font-display margin-top">Accessing the NI18 Blog</h4>
-                        <p>The gateway to <strong class="text-primary">NI18's</strong> wealth of knowledge is this very page and our main blog site at <a href="https://blog.ni18.in/" target="_blank" rel="noopener noreferrer" class="bold text-primary">blog.ni18.in</a>. Once there, you’ll find a treasure trove of articles.</p>
-                        
-                        <h4 class="bold font-display margin-top">What You’ll Find on the NI18 Blog</h4>
-                        
-                        <div class="row gap margin-top">
-                            <i class="text-primary">check_circle</i>
-                            <div class="max">
-                                <strong>Technology Trends:</strong> AI, Cybersecurity, 5G, Cloud Computing, and IoT.
-                            </div>
-                        </div>
-                        <div class="row gap margin-top">
-                            <i class="text-primary">check_circle</i>
-                            <div class="max">
-                                <strong>Programming Tutorials:</strong> JavaScript, Python, React, and PWA Development.
-                            </div>
-                        </div>
-                        <div class="row gap margin-top">
-                            <i class="text-primary">check_circle</i>
-                            <div class="max">
-                                <strong>Career Development:</strong> Resume tips, interview prep, and career growth strategies.
-                            </div>
-                        </div>
+      <div class="drawer-foot">
+        <a href="contact.html" class="btn btn-primary btn-full">Start a Project</a>
+        <p class="status-line">info@ni18.in</p>
+      </div>
+    </nav>
+  </div>
+</dialog>
+<!-- NI18:HEADER:END -->
 
-                        <nav class="center-align margin-top">
-                            <a href="https://blog.ni18.in/" target="_blank" rel="noopener noreferrer" class="button large round">
-                                <span>Visit Our Main Blog Site</span>
-                                <i>open_in_new</i>
-                            </a>
-                        </nav>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Dynamic Blog Listing from blog.ni18.in -->
-        <section id="dynamic-blog-listing" class="padding margin-top">
-            <div class="container">
-                <h2 class="bold font-display text-center margin-bottom">Latest Articles from Our Main Blog</h2>
-                <div id="blogListContainer" class="padding">
-                    <p id="loadingMessage" class="center-align text-on-surface-variant py-8">Loading latest posts...</p>
-                    <!-- Cards will be inserted here by JavaScript -->
-                </div>
-            </div>
-        </section>
-
-        <!-- Static/Curated Blog Listing -->
-        <section id="curated-blog-listing" class="padding margin-top">
-            <div class="container">
-                <h2 class="bold font-display text-center margin-bottom">Featured Articles & Resources</h2>
-                <div id="static-blog-list-container" class="grid">
-                    <!-- Static blogs will be dynamically loaded here -->
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer Placeholder -->
-    <footer class="padding primary-container margin-top">
-    <div class="grid">
-        <div class="s12 m4">
-            <h5 class="bold font-display">NI18</h5>
-            <p class="margin-top">Innovative technology solutions for a digital-first world. We empower businesses to grow, optimize, and succeed through cutting-edge software engineering and digital transformation.</p>
+  <main id="main-content" class="page-main" style="padding-block-start: var(--header-h);">
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="page-hero-inner">
+          <nav aria-label="Breadcrumb">
+            <ol class="breadcrumb">
+              <li><a href="index.html">Home</a></li>
+              <li aria-current="page">Blogs</li>
+            </ol>
+          </nav>
+          <h1>Tech Blog &amp; Developer Guides</h1>
+          <p class="hero-lead">Hands-on tutorials, app showcases, AI tooling reviews, C-DAC guides, and quick fixes — plus live dispatches from <a href="https://blog.ni18.in/" target="_blank" rel="noopener noreferrer" style="color: var(--accent); font-weight: 600;">blog.ni18.in</a>.</p>
+          <div class="cluster">
+            <a href="https://blog.ni18.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <span>Visit blog.ni18.in</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+            <a href="best-blogs.html" class="btn btn-outline">Browse 430+ Post Archive</a>
+          </div>
         </div>
-        <div class="s12 m4">
-            <h6 class="bold font-display">Quick Links</h6>
-            <nav class="vertical margin-top">
-                <a href="index.html" class="row gap"><i>home</i> <span>Home</span></a>
-                <a href="index.html#services" class="row gap"><i>dns</i> <span>Services</span></a>
-                <a href="blogs.html" class="row gap"><i>article</i> <span>Blogs</span></a>
-                <a href="about.html" class="row gap"><i>info</i> <span>About Us</span></a>
-                <a href="contact.html" class="row gap"><i>mail</i> <span>Contact</span></a>
-                <a href="privacy-policy.html" class="row gap"><i>security</i> <span>Privacy Policy</span></a>
-                <a href="terms-of-service.html" class="row gap"><i>gavel</i> <span>Terms of Service</span></a>
-            </nav>
+      </div>
+    </section>
+
+    <!-- Curated Articles (Static HTML for instant LCP & full SEO indexing) -->
+    <section id="curated-blog-listing" class="section">
+      <div class="wrap stack-lg">
+        <div class="section-head" style="margin-block-end: 0;">
+          <span class="kicker"><span class="kicker-dot" aria-hidden="true"></span>01 / Featured Library</span>
+          <h2>Curated articles &amp; resources</h2>
         </div>
-        <div class="s12 m4">
-            <h6 class="bold font-display">Connect With Us</h6>
-            <div class="row gap margin-top">
-                <a href="https://www.linkedin.com/company/ni18" aria-label="NI18 LinkedIn Profile" target="_blank" rel="noopener noreferrer" class="button circle transparent large"><i>link</i></a>
-                <a href="https://x.com/ni18_in" aria-label="NI18 Twitter Profile" target="_blank" rel="noopener noreferrer" class="button circle transparent large"><i>chat</i></a>
-                <a href="https://github.com/ni18-in" aria-label="NI18 GitHub Profile" target="_blank" rel="noopener noreferrer" class="button circle transparent large"><i>folder</i></a>
+
+        <search class="toolbar" aria-label="Filter articles">
+          <div class="toolbar-row">
+            <div class="search-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <label for="blogSearch" class="visually-hidden">Search articles</label>
+              <input type="search" id="blogSearch" class="input" placeholder="Search guides (e.g., JavaScript, Marathi, C-DAC, AI)..." autocomplete="off">
+              <button type="button" id="blogClear" class="search-clear hidden" aria-label="Clear search">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" style="position:static;inline-size:16px;block-size:16px;"><path d="M18 6 6 18M6 6l12 12"/></svg>
+              </button>
             </div>
-            <p class="margin-top">Email: <a href="mailto:info@ni18.in" class="bold">info@ni18.in</a></p>
+            <span id="blogCount" class="status-line" aria-live="polite">25 articles</span>
+          </div>
+
+          <div class="chip-row" role="group" aria-label="Filter by topic">
+            <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-chip" data-filter="onsite" aria-pressed="false">On-Site Guides</button>
+            <button type="button" class="filter-chip" data-filter="apps" aria-pressed="false">Android Apps</button>
+            <button type="button" class="filter-chip" data-filter="webdev" aria-pressed="false">Web Dev</button>
+            <button type="button" class="filter-chip" data-filter="sfcc" aria-pressed="false">SFCC</button>
+            <button type="button" class="filter-chip" data-filter="ai" aria-pressed="false">AI &amp; Tools</button>
+            <button type="button" class="filter-chip" data-filter="cdac" aria-pressed="false">Exam &amp; C-DAC</button>
+            <button type="button" class="filter-chip" data-filter="fixes" aria-pressed="false">Quick Fixes</button>
+          </div>
+        </search>
+
+        <div id="curatedGrid" class="grid-3">
+          <a href="blogs/free-browser-based-developer-tools-guide.html" class="bento-card accent-card" data-cats="onsite webdev ai">
+            <div class="bento-top"><span class="tag accent">On-Site</span><span class="card-index">NEW</span></div>
+            <h3>Privacy-First Browser Developer Tools Guide</h3>
+            <p class="card-body">Client-side workflows for JSON diffs, JWT inspection, cURL conversion, UUIDs, PX↔REM math, and local image compression.</p>
+            <span class="card-link"><span>Read Guide</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+          </a>
+
+          <a href="blogs/mpsc-exam-preparation-strategy-marathi.html" class="bento-card" data-cats="onsite cdac apps">
+            <div class="bento-top"><span class="tag ok">Exam Prep</span><span class="card-index">NEW</span></div>
+            <h3>Smart MPSC Exam Preparation Strategy</h3>
+            <p class="card-body">A structured Rajyaseva, PSI, STI, and ASO study plan pairing PYQs, Marathi explanations, and offline mock quizzes.</p>
+            <span class="card-link"><span>Read Guide</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+          </a>
+
+          <a href="blogs/salesforce-commerce-cloud-learning-roadmap.html" class="bento-card" data-cats="onsite webdev sfcc">
+            <div class="bento-top"><span class="tag accent">SFCC</span><span class="card-index">NEW</span></div>
+            <h3>Salesforce Commerce Cloud (SFCC) Roadmap</h3>
+            <p class="card-body">Learn SFRA controllers, cartridge paths, SCAPI/OCAPI services, caching, performance tuning, and certification practice tips.</p>
+            <span class="card-link"><span>Read Guide</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+          </a>
+
+          <a href="blogs/all-english-grammar-in-marathi.html" class="bento-card" data-cats="onsite apps cdac">
+            <div class="bento-top"><span class="tag signal">Android App</span><span class="card-index">NEW</span></div>
+            <h3>All English Grammar in Marathi</h3>
+            <p class="card-body">Master English grammar easily with our comprehensive offline learning app featuring explanations and examples in Marathi.</p>
+            <span class="card-link"><span>Read Guide</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+          </a>
+
+          <a href="blogs/javascript-roadmap.html" class="bento-card" data-cats="onsite webdev">
+            <div class="bento-top"><span class="tag accent">On-Site</span><span class="card-index">WEB</span></div>
+            <h3>JavaScript Roadmap: Basics to Advanced</h3>
+            <p class="card-body">A structured step-by-step roadmap for learning modern JavaScript, DOM APIs, async flows, and real-world projects.</p>
+            <span class="card-link"><span>Read Guide</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+          </a>
+
+          <a href="blogs/typescript-vs-javascript-comprehensive-comparison.html" class="bento-card" data-cats="onsite webdev">
+            <div class="bento-top"><span class="tag accent">On-Site</span><span class="card-index">WEB</span></div>
+            <h3>TypeScript vs JavaScript Comparison</h3>
+            <p class="card-body">Compare static typing, tooling, runtime performance, and scalability to pick the right language for your team.</p>
+            <span class="card-link"><span>Read Guide</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+          </a>
+
+          <a href="blogs/how-to-choose-the-right-technology-stack-for-your-project.html" class="bento-card" data-cats="onsite webdev">
+            <div class="bento-top"><span class="tag accent">On-Site</span><span class="card-index">ARCH</span></div>
+            <h3>How to Choose the Right Technology Stack</h3>
+            <p class="card-body">Practical criteria for evaluating requirements, scalability, team skill, and cost when planning a new software build.</p>
+            <span class="card-link"><span>Read Guide</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+          </a>
+
+          <a href="blogs/github-ssh-remote-host-identification-changed-error.html" class="bento-card" data-cats="onsite fixes">
+            <div class="bento-top"><span class="tag ok">Quick Fix</span><span class="card-index">GIT</span></div>
+            <h3>Fix GitHub SSH Host Identification Changed</h3>
+            <p class="card-body">Safely remove stale host keys, verify GitHub's official SSH fingerprints, and resolve remote push/pull errors in minutes.</p>
+            <span class="card-link"><span>Read Guide</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+          </a>
+
+          <a href="blogs/bible-quiz-app.html" class="bento-card" data-cats="onsite apps">
+            <div class="bento-top"><span class="tag signal">Android App</span><span class="card-index">APP</span></div>
+            <h3>Bible Quiz App</h3>
+            <p class="card-body">Discover our interactive Android Bible Quiz application with timed challenges, progress tracking, and study topics.</p>
+            <span class="card-link"><span>Read Guide</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+          </a>
+
+          <a href="blogs/best-ai-beauty-test.html" class="bento-card" data-cats="onsite ai">
+            <div class="bento-top"><span class="tag">AI Tools</span><span class="card-index">AI</span></div>
+            <h3>Best AI Beauty Test Tools</h3>
+            <p class="card-body">Explore how AI-powered facial analysis tools work, privacy considerations, and popular free web utilities.</p>
+            <span class="card-link"><span>Read Guide</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+          </a>
+
+          <a href="best-blogs.html" class="bento-card" data-cats="onsite webdev cdac fixes ai">
+            <div class="bento-top"><span class="tag ok">Directory</span><span class="card-index">430+</span></div>
+            <h3>Best Blogs &amp; Full Archive</h3>
+            <p class="card-body">Searchable index of every post, category, tag, and web story published on blog.ni18.in.</p>
+            <span class="card-link"><span>Open Archive</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+          </a>
+
+          <a href="https://blog.ni18.in/deepseek-ai/" target="_blank" rel="noopener noreferrer" class="bento-card" data-cats="ai">
+            <div class="bento-top"><span class="tag">blog.ni18.in</span><span class="card-index">EXT</span></div>
+            <h3>DeepSeek AI Overview</h3>
+            <p class="card-body">An overview of DeepSeek AI models, capabilities, and developer use cases.</p>
+            <span class="card-link"><span>Read Externally</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
+
+          <a href="https://blog.ni18.in/top-7-ai-powered-ides-for-developers/" target="_blank" rel="noopener noreferrer" class="bento-card" data-cats="ai webdev">
+            <div class="bento-top"><span class="tag">blog.ni18.in</span><span class="card-index">EXT</span></div>
+            <h3>Top 7 AI-Powered IDEs for Developers</h3>
+            <p class="card-body">Compare leading AI-enhanced editors and code assistants built for modern engineering workflows.</p>
+            <span class="card-link"><span>Read Externally</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
+
+          <a href="https://blog.ni18.in/project-ideas-for-cdac/" target="_blank" rel="noopener noreferrer" class="bento-card" data-cats="cdac">
+            <div class="bento-top"><span class="tag">blog.ni18.in</span><span class="card-index">EXT</span></div>
+            <h3>Project Ideas for C-DAC</h3>
+            <p class="card-body">Innovative final-project concepts tailored for C-DAC PG-DAC and diploma students.</p>
+            <span class="card-link"><span>Read Externally</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
+
+          <a href="https://blog.ni18.in/cdac-institutes-placement-overview/" target="_blank" rel="noopener noreferrer" class="bento-card" data-cats="cdac">
+            <div class="bento-top"><span class="tag">blog.ni18.in</span><span class="card-index">EXT</span></div>
+            <h3>C-DAC Institutes Placement Overview</h3>
+            <p class="card-body">Insights into C-DAC placement statistics, trends, and how major training centers compare.</p>
+            <span class="card-link"><span>Read Externally</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
+
+          <a href="https://blog.ni18.in/pg-dac-syllabus/" target="_blank" rel="noopener noreferrer" class="bento-card" data-cats="cdac">
+            <div class="bento-top"><span class="tag">blog.ni18.in</span><span class="card-index">EXT</span></div>
+            <h3>PG-DAC Syllabus Breakdown</h3>
+            <p class="card-body">Detailed module-by-module syllabus reference for the PG-DAC postgraduate diploma.</p>
+            <span class="card-link"><span>Read Externally</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
+
+          <a href="https://blog.ni18.in/javascript-interview-topics-and-common-questions/" target="_blank" rel="noopener noreferrer" class="bento-card" data-cats="webdev">
+            <div class="bento-top"><span class="tag">blog.ni18.in</span><span class="card-index">EXT</span></div>
+            <h3>JavaScript Interview Topics &amp; Questions</h3>
+            <p class="card-body">Core language concepts, closures, event loop patterns, and commonly asked frontend interview questions.</p>
+            <span class="card-link"><span>Read Externally</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
+
+          <a href="https://blog.ni18.in/category/fix/" target="_blank" rel="noopener noreferrer" class="bento-card" data-cats="fixes">
+            <div class="bento-top"><span class="tag">blog.ni18.in</span><span class="card-index">EXT</span></div>
+            <h3>Troubleshooting &amp; Fixes Archive</h3>
+            <p class="card-body">A curated collection of quick fixes for Spring Boot, React Native, Python, Selenium, and Android issues.</p>
+            <span class="card-link"><span>Read Externally</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
+
+          <a href="https://blog.ni18.in/npm-error-could-not-determine-executable-to-run/" target="_blank" rel="noopener noreferrer" class="bento-card" data-cats="fixes webdev">
+            <div class="bento-top"><span class="tag">blog.ni18.in</span><span class="card-index">EXT</span></div>
+            <h3>Fix 'npm error could not determine executable'</h3>
+            <p class="card-body">Step-by-step fix for resolving missing package executable errors when running npx commands.</p>
+            <span class="card-link"><span>Read Externally</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
+
+          <a href="https://blog.ni18.in/will-ai-take-over-developers/" target="_blank" rel="noopener noreferrer" class="bento-card" data-cats="ai">
+            <div class="bento-top"><span class="tag">blog.ni18.in</span><span class="card-index">EXT</span></div>
+            <h3>Will AI Take Over Developers?</h3>
+            <p class="card-body">A balanced analysis of how AI coding tools are reshaping software engineering roles and skills.</p>
+            <span class="card-link"><span>Read Externally</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
+
+          <a href="https://blog.ni18.in/prompts-to-create-stunning-ghibli-style-images/" target="_blank" rel="noopener noreferrer" class="bento-card" data-cats="ai">
+            <div class="bento-top"><span class="tag">blog.ni18.in</span><span class="card-index">EXT</span></div>
+            <h3>Prompts for Ghibli-Style AI Images</h3>
+            <p class="card-body">Creative prompt templates and lighting tips for generating hand-painted storybook illustrations.</p>
+            <span class="card-link"><span>Read Externally</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
+
+          <a href="https://blog.ni18.in/how-us-and-canadian-college-students-can-get-free-chatgpt-plus-in-2025/" target="_blank" rel="noopener noreferrer" class="bento-card" data-cats="ai">
+            <div class="bento-top"><span class="tag">blog.ni18.in</span><span class="card-index">EXT</span></div>
+            <h3>Student Guide to Free ChatGPT Plus</h3>
+            <p class="card-body">Eligibility notes and instructions covering promotional student access options.</p>
+            <span class="card-link"><span>Read Externally</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
+
+          <a href="https://blog.ni18.in/web-stories/" target="_blank" rel="noopener noreferrer" class="bento-card" data-cats="webdev ai">
+            <div class="bento-top"><span class="tag">blog.ni18.in</span><span class="card-index">EXT</span></div>
+            <h3>Google Web Stories</h3>
+            <p class="card-body">Visual, mobile-friendly quick reads summarizing programming concepts and tech news.</p>
+            <span class="card-link"><span>Read Externally</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
+
+          <a href="https://sites.google.com/view/toptopic/home" target="_blank" rel="noopener noreferrer" class="bento-card" data-cats="webdev">
+            <div class="bento-top"><span class="tag">External</span><span class="card-index">EXT</span></div>
+            <h3>Top Topic Hub</h3>
+            <p class="card-body">Thought-provoking tech highlights and curated learning links across software topics.</p>
+            <span class="card-link"><span>Visit Site</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
+
+          <a href="https://sites.google.com/view/codefixcentral/fix" target="_blank" rel="noopener noreferrer" class="bento-card" data-cats="fixes">
+            <div class="bento-top"><span class="tag">External</span><span class="card-index">EXT</span></div>
+            <h3>CodeFix Central</h3>
+            <p class="card-body">A quick-reference index of common error explanations and developer troubleshooting notes.</p>
+            <span class="card-link"><span>Visit Site</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
         </div>
+
+        <div id="blogEmpty" class="empty-state hidden">
+          <h3>No matching articles found</h3>
+          <p class="text-muted">Try a broader keyword or clear the active topic filter.</p>
+          <button type="button" id="blogReset" class="btn btn-outline btn-sm">Reset filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Feed from blog.ni18.in (safe DOM rendering, zero XSS) -->
+    <section id="dynamic-blog-listing" class="section section-divider">
+      <div class="wrap stack-lg">
+        <div class="section-head" style="margin-block-end: 0;">
+          <span class="kicker"><span class="kicker-dot" aria-hidden="true"></span>02 / Live Feed</span>
+          <h2>Latest dispatches from blog.ni18.in</h2>
+        </div>
+
+        <div id="blogListContainer" class="grid-3">
+          <div class="empty-state" id="loadingMessage">
+            <p class="text-muted">Loading latest posts from blog.ni18.in...</p>
+            <a href="https://blog.ni18.in/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Open blog.ni18.in directly</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- NI18:FOOTER:START -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="stack-sm">
+        <a href="index.html" class="brand" aria-label="NI18 — Home">
+          <svg class="brand-mark" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#0d1117"/>
+            <path d="M22 14L50 11L46 50L18 53Z" fill="#1248d4"/>
+            <text x="32" y="41" text-anchor="middle" font-family="'Space Grotesk', system-ui, sans-serif" font-weight="800" font-size="24" letter-spacing="-1.5" fill="#ffffff">ni18</text>
+          </svg>
+          <span class="brand-name"><span>NI18</span><span class="brand-sub">Studio</span></span>
+        </a>
+        <p class="text-muted" style="max-inline-size: 34ch;">Engineering-led digital studio specializing in custom software, Salesforce Commerce Cloud, SEO growth, and practical developer tools.</p>
+        <p><a href="mailto:info@ni18.in" style="font-weight: 600; color: var(--accent);">info@ni18.in</a></p>
+      </div>
+
+      <div>
+        <h2 class="footer-heading">Studio</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="footer-heading">Tools &amp; Reading</h2>
+        <ul class="footer-links">
+          <li><a href="apps.html">Apps &amp; Tools Hub</a></li>
+          <li><a href="blogs.html">Tech Blog</a></li>
+          <li><a href="c-dac-center-finder.html">C-DAC Center Finder</a></li>
+          <li><a href="best-blogs.html">430+ Post Archive</a></li>
+          <li><a href="https://blog.ni18.in/" target="_blank" rel="noopener noreferrer">blog.ni18.in</a></li>
+        </ul>
+      </div>
+
+      <div class="stack-sm">
+        <h2 class="footer-heading">Connect</h2>
+        <div class="social-row">
+          <a href="https://www.linkedin.com/company/ni18" aria-label="NI18 on LinkedIn" target="_blank" rel="noopener noreferrer" class="social-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          </a>
+          <a href="https://x.com/ni18_in" aria-label="NI18 on X" target="_blank" rel="noopener noreferrer" class="social-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://github.com/ni18-in" aria-label="NI18 on GitHub" target="_blank" rel="noopener noreferrer" class="social-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@ni18_in" aria-label="NI18 on YouTube" target="_blank" rel="noopener noreferrer" class="social-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/ni18.in/" aria-label="NI18 on Instagram" target="_blank" rel="noopener noreferrer" class="social-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+        </div>
+        <ul class="footer-links">
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-of-service.html">Terms of Service</a></li>
+        </ul>
+      </div>
     </div>
-    <hr class="margin-vertical">
-    <div class="row align-center justify-between">
-        <p class="text-sm">© <span id="currentYear"></span> NI18. All Rights Reserved. Crafted with <i>favorite</i> by NI18.</p>
-        <p class="text-sm">For optimal experience, please ensure JavaScript is enabled.</p>
+
+    <div class="footer-bottom">
+      <p>© <span id="currentYear">2027</span> NI18. All rights reserved.</p>
+      <p class="mono" style="font-size: 0.76rem;">Built for speed, clarity &amp; accessibility.</p>
     </div>
+  </div>
 </footer>
 
+<button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 19V5M5 12l7-7 7 7"/>
+  </svg>
+</button>
+<!-- NI18:FOOTER:END -->
 
+  <script src="script.js" defer></script>
+  <script>
+    // Curated article filtering
+    document.addEventListener('DOMContentLoaded', () => {
+      const searchInput = document.getElementById('blogSearch');
+      const clearBtn = document.getElementById('blogClear');
+      const countEl = document.getElementById('blogCount');
+      const emptyEl = document.getElementById('blogEmpty');
+      const resetBtn = document.getElementById('blogReset');
+      const chips = [...document.querySelectorAll('[data-filter]')];
+      const cards = [...document.querySelectorAll('#curatedGrid > a.bento-card')];
+      let activeFilter = 'all';
 
+      function applyFilter() {
+        const q = (searchInput.value || '').trim().toLowerCase();
+        clearBtn.classList.toggle('hidden', q.length === 0);
+        let visible = 0;
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    <script src="script.js" defer></script>
-
-    <!-- Page Specific Script -->
-    <script>
-        // Static Blog List
-        const staticBlogs = [
-            { title: "How to Choose the Right Technology Stack for Your Project", file: "blogs/how-to-choose-the-right-technology-stack-for-your-project.html", summary: "Guidance on selecting the optimal tech stack for development projects." },
-            { title: "BIBLE QUIZ APP", file: "blogs/bible-quiz-app.html", summary: "Discover our interactive Bible Quiz application." },
-            { title: "Best Blogs", file: "best-blogs.html", summary: "Discover our Best Blogs." },
-            { title: "Best AI Beauty Test", file: "blogs/best-ai-beauty-test.html", summary: "Explore AI-powered beauty analysis tools." },
-            { title: "TypeScript vs JavaScript: A Comprehensive Comparison", file: "blogs/typescript-vs-javascript-comprehensive-comparison.html", summary: "Comparing TypeScript and JavaScript for modern web development." },
-            { title: "Deepseek AI", file: "https://blog.ni18.in/deepseek-ai/", external: true, summary: "An overview of Deepseek AI and its capabilities." },
-            { title: "Top 7 AI-Powered IDEs for Developers in 2025", file: "https://blog.ni18.in/top-7-ai-powered-ides-for-developers/", external: true, summary: "A look at leading AI-enhanced Integrated Development Environments." },
-            { title: "Project Ideas for CDAC", file: "https://blog.ni18.in/project-ideas-for-cdac/", external: true, summary: "Innovative project concepts for C-DAC students." },
-            { title: "CDAC Institutes Placement Overview", file: "https://blog.ni18.in/cdac-institutes-placement-overview/", external: true, summary: "Insights into C-DAC placement statistics and trends." },
-            { title: "Fix issues - ni18 Blog ", file: "https://blog.ni18.in/category/fix/", external: true, summary: "A collection of troubleshooting guides and fixes." },
-            { title: "Google Web Stories", file: "https://blog.ni18.in/web-stories/", external: true, summary: "Explore our engaging Google Web Stories." },
-            { title: "JavaScript Interview Topics", file: "https://blog.ni18.in/javascript-interview-topics-and-common-questions/", external: true, summary: "Key topics and questions for JavaScript interviews." },
-            { title: "PG DAC Syllabus", file: "https://blog.ni18.in/pg-dac-syllabus/", external: true, summary: "Detailed syllabus for the PG-DAC course." },
-            { title: "JavaScript Road Map", file: "blogs/javascript-roadmap.html", summary: "A comprehensive roadmap for learning JavaScript." },
-            { title: "Top Topic", file: "https://sites.google.com/view/toptopic/home", external: true, summary: "Your source for insightful and thought-provoking tech articles." },
-            { title: "Fix 'npm error could not determine executable'", file: "https://blog.ni18.in/npm-error-could-not-determine-executable-to-run/", external: true, summary: "Troubleshooting a common npm error." },
-            { title: "Will AI Take Over Developers?", file: "https://blog.ni18.in/will-ai-take-over-developers/", external: true, summary: "An analysis of AI's impact on software development careers." },
-            { title: "How to Fix Issues", file: "https://sites.google.com/view/codefixcentral/fix", external: true, summary: "Central hub for code fixes and troubleshooting." },
-            { title: "Prompts for Ghibli-Style Images", file: "https://blog.ni18.in/prompts-to-create-stunning-ghibli-style-images/", external: true, summary: "Creative prompts for generating Ghibli-inspired AI art." },
-            { title: "How to get ChatGPT plus free", file: "https://blog.ni18.in/how-us-and-canadian-college-students-can-get-free-chatgpt-plus-in-2025/", external: true, summary: "Information on accessing ChatGPT Plus for students." }
-        ];
-
-        const staticBlogListContainer = document.getElementById('static-blog-list-container');
-        if (staticBlogListContainer) {
-            staticBlogs.forEach(blog => {
-                const blogCard = `
-                    <div class="s12 m6 l4">
-                        <article class="card padding border center-align card-hover flex flex-col justify-between" style="height: 100%;">
-                            <h5 class="bold font-display margin-top">${blog.title}</h5>
-                            <p class="text-sm margin-bottom">${blog.summary || 'Click to read more.'}</p>
-                            <nav class="center-align margin-top">
-                                <a href="${blog.file}" ${blog.external ? 'target="_blank" rel="noopener noreferrer"' : ''} class="button outline round">
-                                    <span>Read Article</span>
-                                    ${blog.external ? '<i>open_in_new</i>' : '<i>arrow_forward</i>'}
-                                </a>
-                            </nav>
-                        </article>
-                    </div>
-                `;
-                staticBlogListContainer.innerHTML += blogCard;
-            });
+        for (const card of cards) {
+          const cats = (card.getAttribute('data-cats') || '').split(/\s+/);
+          const matchesCat = activeFilter === 'all' || cats.includes(activeFilter);
+          const matchesText = !q || card.textContent.toLowerCase().includes(q);
+          const show = matchesCat && matchesText;
+          card.classList.toggle('hidden', !show);
+          if (show) visible++;
         }
 
-        // Dynamic Blog List from Blogger Feed
-        var postItems = [];
-        function bloggersitemap(json) {
-            const loadingMessage = document.getElementById('loadingMessage');
-            if (loadingMessage) loadingMessage.style.display = 'none';
+        countEl.textContent = `${visible} ${visible === 1 ? 'article' : 'articles'}`;
+        emptyEl.classList.toggle('hidden', visible > 0);
+      }
 
-            function extractPostData(entry) {
-                var postData = {
-                    title: entry.title.$t,
-                    url: '',
-                    label: 'Uncategorized',
-                    recent: false,
-                    summary: entry.summary ? entry.summary.$t.replace(/<[^>]+>/g, '').substring(0, 100) + '...' : 'No summary available.'
-                };
-                if (entry.link) {
-                    for (var i = 0; i < entry.link.length; i++) {
-                        if (entry.link[i].rel === 'alternate') {
-                            postData.url = entry.link[i].href;
-                            break;
-                        }
-                    }
-                }
-                if (entry.category && entry.category.length > 0) {
-                    postData.label = entry.category[0].term.replace(/;.*$/, '');
-                }
-                return postData;
-            }
+      searchInput.addEventListener('input', applyFilter);
+      clearBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        searchInput.focus();
+        applyFilter();
+      });
 
-            if (json && json.feed && json.feed.entry) {
-                postItems = json.feed.entry.map(extractPostData);
-                postItems.forEach(function (post, index) {
-                    post.recent = index < 5;
-                });
-            } else {
-                console.error("Blogger feed data is missing or in unexpected format:", json);
-            }
-            displayToc();
-        }
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          activeFilter = chip.getAttribute('data-filter') || 'all';
+          chips.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+          applyFilter();
+        });
+      });
 
-        function displayToc() {
-            const blogListContainer = document.getElementById('blogListContainer');
-            if (!blogListContainer) return;
+      resetBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        activeFilter = 'all';
+        chips.forEach((c) => c.setAttribute('aria-pressed', String(c.getAttribute('data-filter') === 'all')));
+        applyFilter();
+      });
+    });
 
-            if (postItems.length === 0) {
-                blogListContainer.innerHTML = '<p class="center-align text-on-surface-variant py-8">No posts found from Blogger feed. Please visit our <a href="https://blog.ni18.in/" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">main blog site</a>.</p>';
-                return;
-            }
+    // Safe Blogger JSONP renderer (strictly textContent + validated URLs)
+    function safeHttpUrl(url) {
+      try {
+        const parsed = new URL(url);
+        return parsed.protocol === 'https:' || parsed.protocol === 'http:' ? parsed.href : 'https://blog.ni18.in/';
+      } catch {
+        return 'https://blog.ni18.in/';
+      }
+    }
 
-            let html = '<div class="grid">';
+    function stripHtml(text) {
+      const div = document.createElement('div');
+      div.innerHTML = String(text || '');
+      return (div.textContent || '').trim();
+    }
 
-            postItems.forEach(post => {
-                html += `
-                    <div class="s12 m6">
-                        <article class="card padding border center-align card-hover flex flex-col justify-between" style="height: 100%;">
-                            <div class="row gap margin-bottom">
-                                <span class="chip secondary-container text-on-secondary-container">${post.label}</span>
-                                ${post.recent ? '<span class="chip primary-container text-on-primary-container">New</span>' : ''}
-                            </div>
-                            <h5 class="bold font-display margin-top">
-                                <a href="${post.url}" target="_blank" class="text-primary">${post.title}</a>
-                            </h5>
-                            <p class="text-sm margin-bottom">${post.summary}</p>
-                            <nav class="center-align margin-top">
-                                <a href="${post.url}" target="_blank" class="button outline round">
-                                    <span>View Post</span>
-                                    <i>arrow_forward</i>
-                                </a>
-                            </nav>
-                        </article>
-                    </div>
-                `;
-            });
+    let feedResolved = false;
 
-            html += '</div>';
-            blogListContainer.innerHTML = html;
-        }
-    </script>
-    <script
-        src="https://blog.ni18.in/feeds/posts/summary?alt=json-in-script&callback=bloggersitemap&max-results=5" defer></script>
+    function showFeedFallback(message) {
+      const container = document.getElementById('blogListContainer');
+      if (!container) return;
+      container.replaceChildren();
+      const empty = document.createElement('div');
+      empty.className = 'empty-state';
+      const p = document.createElement('p');
+      p.className = 'text-muted';
+      p.textContent = message;
+      const a = document.createElement('a');
+      a.href = 'https://blog.ni18.in/';
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.className = 'btn btn-outline btn-sm';
+      a.textContent = 'Visit blog.ni18.in';
+      empty.append(p, a);
+      container.appendChild(empty);
+    }
+
+    function bloggersitemap(json) {
+      feedResolved = true;
+      const container = document.getElementById('blogListContainer');
+      if (!container) return;
+      container.replaceChildren();
+
+      const entries = json && json.feed && Array.isArray(json.feed.entry) ? json.feed.entry : [];
+      if (entries.length === 0) {
+        showFeedFallback('No recent posts returned from the feed.');
+        return;
+      }
+
+      entries.slice(0, 6).forEach((entry, index) => {
+        const title = entry.title && entry.title.$t ? entry.title.$t : 'Untitled post';
+        const altLink = (entry.link || []).find((l) => l.rel === 'alternate');
+        const href = safeHttpUrl(altLink ? altLink.href : 'https://blog.ni18.in/');
+        const labelRaw = entry.category && entry.category[0] ? entry.category[0].term : 'Article';
+        const label = String(labelRaw).replace(/;.*$/, '').trim() || 'Article';
+        const rawSummary = entry.summary ? stripHtml(entry.summary.$t) : '';
+        const summary = rawSummary.length > 130 ? rawSummary.slice(0, 127) + '...' : (rawSummary || 'Open this article on blog.ni18.in to read more.');
+
+        const card = document.createElement('a');
+        card.href = href;
+        card.target = '_blank';
+        card.rel = 'noopener noreferrer';
+        card.className = 'bento-card';
+
+        const top = document.createElement('div');
+        top.className = 'bento-top';
+
+        const chip = document.createElement('span');
+        chip.className = index < 2 ? 'tag accent' : 'tag';
+        chip.textContent = label;
+
+        const idx = document.createElement('span');
+        idx.className = 'card-index';
+        idx.textContent = index < 2 ? 'NEW' : `0${index + 1}`;
+        top.append(chip, idx);
+
+        const h3 = document.createElement('h3');
+        h3.textContent = title;
+
+        const body = document.createElement('p');
+        body.className = 'card-body';
+        body.textContent = summary;
+
+        const linkLabel = document.createElement('span');
+        linkLabel.className = 'card-link';
+        linkLabel.textContent = 'View Post →';
+
+        card.append(top, h3, body, linkLabel);
+        container.appendChild(card);
+      });
+    }
+  </script>
+  <script>
+    (function loadLiveFeed() {
+      const s = document.createElement('script');
+      s.src = 'https://blog.ni18.in/feeds/posts/summary?alt=json-in-script&callback=bloggersitemap&max-results=6';
+      s.async = true;
+      s.onerror = () => {
+        if (!feedResolved) showFeedFallback('Live feed could not be loaded in this browser. Browse all posts directly on blog.ni18.in.');
+      };
+      setTimeout(() => {
+        if (!feedResolved) showFeedFallback('Live feed took too long to respond. Browse all posts directly on blog.ni18.in.');
+      }, 4500);
+      document.body.appendChild(s);
+    })();
+  </script>
 </body>
 
 </html>
