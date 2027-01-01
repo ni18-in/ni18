@@ -183,7 +183,7 @@
 
       <div class="drawer-foot">
         <a href="contact.html" class="btn btn-primary btn-full">Start a Project</a>
-        <p class="status-line">info@ni18.in</p>
+        <p class="status-line">ask.ni18.in@gmail.com</p>
       </div>
     </nav>
   </div>
@@ -213,11 +213,11 @@
           <div class="stack-md">
             <article class="bento-card accent-card">
               <span class="card-index">DIRECT EMAIL</span>
-              <h3><a href="mailto:info@ni18.in" style="text-decoration: none;">info@ni18.in</a></h3>
+              <h3><a href="mailto:ask.ni18.in@gmail.com" style="text-decoration: none;">ask.ni18.in@gmail.com</a></h3>
               <p class="card-body">Best for project inquiries, SFCC consulting scopes, partnerships, or feedback on our tools and guides.</p>
               <div class="cluster">
-                <a href="mailto:info@ni18.in" class="btn btn-primary btn-sm">Open Mail App</a>
-                <button type="button" class="btn btn-outline btn-sm" id="copyEmailBtn" data-email="info@ni18.in">Copy Email</button>
+                <a href="mailto:ask.ni18.in@gmail.com" class="btn btn-primary btn-sm">Open Mail App</a>
+                <button type="button" class="btn btn-outline btn-sm" id="copyEmailBtn" data-email="ask.ni18.in@gmail.com">Copy Email</button>
               </div>
             </article>
 
@@ -315,7 +315,7 @@
           <span class="brand-name"><span>NI18</span><span class="brand-sub">Studio</span></span>
         </a>
         <p class="text-muted" style="max-inline-size: 34ch;">Engineering-led digital studio specializing in custom software, Salesforce Commerce Cloud, SEO growth, and practical developer tools.</p>
-        <p><a href="mailto:info@ni18.in" style="font-weight: 600; color: var(--accent);">info@ni18.in</a></p>
+        <p><a href="mailto:ask.ni18.in@gmail.com" style="font-weight: 600; color: var(--accent);">ask.ni18.in@gmail.com</a></p>
       </div>
 
       <div>
@@ -385,7 +385,7 @@
       const copyBtn = document.getElementById('copyEmailBtn');
       if (copyBtn) {
         copyBtn.addEventListener('click', async () => {
-          const email = copyBtn.getAttribute('data-email') || 'info@ni18.in';
+          const email = copyBtn.getAttribute('data-email') || 'ask.ni18.in@gmail.com';
           try {
             await navigator.clipboard.writeText(email);
             if (window.ni18Toast) window.ni18Toast('Copied ' + email);
@@ -423,11 +423,11 @@
             status.textContent = 'Thanks! Your message has been sent. We will get back to you soon.';
           } else {
             status.className = 'notice error';
-            status.textContent = 'Sorry, something went wrong while sending your message. Please email info@ni18.in directly.';
+            status.textContent = 'Sorry, something went wrong while sending your message. Please email ask.ni18.in@gmail.com directly.';
           }
         } catch {
           status.className = 'notice error';
-          status.textContent = 'Network error — please check your connection or email info@ni18.in directly.';
+          status.textContent = 'Network error — please check your connection or email ask.ni18.in@gmail.com directly.';
         } finally {
           submitBtn.disabled = false;
           if (label) label.textContent = originalText;
