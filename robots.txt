@@ -1,7 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /components/
-Disallow: /scripts/
-Disallow: /blogs/blog-template.html
 
 Sitemap: https://ni18-in.github.io/ni18/sitemap.xml
